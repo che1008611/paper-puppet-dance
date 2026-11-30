@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "photocraft": {
+      "command": "D:/软件66/PhotoCraft/photocraft-cli.exe",
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "D:/<projects>/projects/puppet-dance/photocraft-test",
+        "--automation-write-root",
+        "D:/<projects>/projects/puppet-dance/photocraft-test"
+      ]
+    }
+  }
+}

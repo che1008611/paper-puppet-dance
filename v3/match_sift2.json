@@ -1,0 +1,107 @@
+{
+ "face": {
+  "scale": 0.0,
+  "angle": 126.007,
+  "center": [
+   658.61,
+   1037.62
+  ],
+  "inliers": 6,
+  "good": 22,
+  "up": 1,
+  "size": [
+   193,
+   263
+  ]
+ },
+ "eye_left": {
+  "scale": 5.6864,
+  "angle": 165.052,
+  "center": [
+   438.56,
+   458.96
+  ],
+  "inliers": 3,
+  "good": 22,
+  "up": 2,
+  "size": [
+   99,
+   59
+  ]
+ },
+ "eye_right": {
+  "scale": 26.6644,
+  "angle": 127.787,
+  "center": [
+   498.75,
+   927.98
+  ],
+  "inliers": 2,
+  "good": 18,
+  "up": 2,
+  "size": [
+   98,
+   59
+  ]
+ },
+ "mouth": {
+  "scale": 15.2118,
+  "angle": 165.087,
+  "center": [
+   430.5,
+   1160.97
+  ],
+  "inliers": 2,
+  "good": 5,
+  "up": 3,
+  "size": [
+   54,
+   17
+  ]
+ },
+ "hand_book": {
+  "scale": 22.9885,
+  "angle": -22.353,
+  "center": [
+   -1350.45,
+   -1117.65
+  ],
+  "inliers": 3,
+  "good": 57,
+  "up": 1,
+  "size": [
+   259,
+   399
+  ]
+ },
+ "arm_reach": {
+  "scale": 3.8793,
+  "angle": 35.908,
+  "center": [
+   1157.94,
+   1057.54
+  ],
+  "inliers": 4,
+  "good": 64,
+  "up": 1,
+  "size": [
+   406,
+   287
+  ]
+ },
+ "back_hair": {
+  "scale": 0.1726,
+  "angle": 21.182,
+  "center": [
+   564.64,
+   738.28
+  ],
+  "inliers": 4,
+  "good": 207,
+  "up": 1,
+  "size": [
+   411,
+   635
+  ]
+ }
+}

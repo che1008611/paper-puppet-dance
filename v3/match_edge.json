@@ -1,0 +1,98 @@
+{
+ "dress": {
+  "score": 0.4907,
+  "scale": 1.18,
+  "left": 32,
+  "top": 282,
+  "w": 886,
+  "h": 1218
+ },
+ "front_hair": {
+  "score": 0.7048,
+  "scale": 0.95,
+  "left": 278,
+  "top": 18,
+  "w": 355,
+  "h": 562
+ },
+ "back_hair": {
+  "score": 0.4857,
+  "scale": 0.9,
+  "left": 177,
+  "top": 858,
+  "w": 370,
+  "h": 572
+ },
+ "face": {
+  "score": 0.378,
+  "scale": 0.58,
+  "left": 417,
+  "top": 109,
+  "w": 112,
+  "h": 153
+ },
+ "eye_left": {
+  "score": 0.7603,
+  "scale": 0.34,
+  "left": 446,
+  "top": 137,
+  "w": 34,
+  "h": 20
+ },
+ "eye_right": {
+  "score": 0.7447,
+  "scale": 0.3,
+  "left": 495,
+  "top": 121,
+  "w": 29,
+  "h": 18
+ },
+ "brow_left": {
+  "score": 0.9708,
+  "scale": 0.3,
+  "left": 476,
+  "top": 176,
+  "w": 23,
+  "h": 6
+ },
+ "brow_right": {
+  "score": 0.9631,
+  "scale": 0.34,
+  "left": 491,
+  "top": 135,
+  "w": 27,
+  "h": 6
+ },
+ "mouth": {
+  "score": 0.9025,
+  "scale": 0.39,
+  "left": 483,
+  "top": 162,
+  "w": 21,
+  "h": 7
+ },
+ "nose": {
+  "score": 0.9432,
+  "scale": 0.29,
+  "left": 440,
+  "top": 203,
+  "w": 7,
+  "h": 8
+ },
+ "arm_reach": {
+  "score": 0.4911,
+  "scale": 0.56,
+  "left": 298,
+  "top": 1198,
+  "w": 227,
+  "h": 161
+ },
+ "hand_book": {
+  "score": 0.5421,
+  "scale": 0.5,
+  "left": 420,
+  "top": 181,
+  "w": 130,
+  "h": 200
+ }
+}
