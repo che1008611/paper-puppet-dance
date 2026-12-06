@@ -1,6 +1,10 @@
 # 纸片木偶 v3 · parts_v2 拼装 + 绑骨摆动
 
-<img src="examples/readme-preview.webp" alt="分件装配效果" width="100%">
+<p align="center">
+  <img src="screenshots/01-assembled.png" width="32%" alt="分件拼装结果">
+  <img src="screenshots/02-parts.png" width="32%" alt="12 个独立部件">
+  <img src="screenshots/03-strip.png" width="32%" alt="摆动循环的 8 个关键帧">
+</p>
 
 把 14 张分件贴图按人体结构重新拼装，绑骨后输出摆动循环。不是分层叠图，而是独立部件 + 骨骼驱动。
 
