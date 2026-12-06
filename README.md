@@ -36,6 +36,9 @@
 - 绑骨后第 0 帧与拼装图逐像素比对，平均差 0.02/255。
 - 循环接缝 119→0 帧差与相邻帧差同量级。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/paper-puppet-dance/releases/tag/v1.0.0)。
 ## 许可证
 
 代码与文档采用 MIT License，见 `LICENSE`。分件贴图与角色设计按原素材授权。
